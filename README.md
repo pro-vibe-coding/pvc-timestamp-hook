@@ -1,8 +1,11 @@
 # pvc-timestamp-hook
 
+> [!IMPORTANT]
+> This repo is the old home of the PVC timestamp hook. The hook is now released in [pvc-stack](https://github.com/pglbiscuite/pvc-stack/tree/main/.claude/hooks/timestamp) under the MIT license, as a hook with its settings lines and no installer skill. The skill here stays at the text of v1.0.2 and gets no more updates.
+
 <p align="center"><img src="assets/pvc-timestamp-hook-banner.jpg" alt="pvc-timestamp-hook"></p>
 
-![version](https://img.shields.io/badge/version-v1.0.2-blue) ![type](https://img.shields.io/badge/Claude%20Code-skill-7C5CFF) ![license](https://img.shields.io/badge/license-Apache%202.0-green)
+![version](https://img.shields.io/badge/version-v1.0.3-blue) ![type](https://img.shields.io/badge/Claude%20Code-skill-7C5CFF) ![license](https://img.shields.io/badge/license-Apache%202.0-green)
 
 > Makes a Claude Code project time-aware. Stamps every prompt with the date, weekday, and time.
 
@@ -175,6 +178,7 @@ Three ways to get the time into a session:
 
 ## Changelog
 
+- **v1.0.3 (2026-12-03).** This repo is retired. The hook is now released in the [pvc-stack](https://github.com/pglbiscuite/pvc-stack/tree/main/.claude/hooks/timestamp) repo under the MIT license, as a hook with its settings lines and no installer skill. The skill text here is the one of v1.0.2: only the version line, the badge and the note at the top of this README changed.
 - **v1.0.2 (2026-09-22).** README shows the cream banner `assets/pvc-timestamp-hook-banner.jpg` full width under the title, the card art on a sheet in its own paper color with the PVC five-bar mark bottom right; the social preview matches it with the mark bottom left. Docs only, no change to what the skill does.
 - **v1.0.1 (2026-09-04).** Public release under Apache 2.0. Adds the Apache License 2.0, a NOTICE file, an SPDX header in SKILL.md, a public TRADEMARK.md, REQUIREMENTS.md, and the README artwork under `assets/`. Wording reworked for a general audience, and the description now names the `date` dependency.
 - **v1.0.0 (2026-07-25).** Initial release. Installs the UserPromptSubmit time stamp hook, merges into existing settings, covers the file in `.gitignore`, and falls back to a Python command when `date` is missing.

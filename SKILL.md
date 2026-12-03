@@ -3,7 +3,7 @@ name: pvc-timestamp-hook
 description: Installs a timestamp hook into a target project's .claude/settings.local.json so every prompt in that project arrives stamped with the current date, weekday, and time. Use when asked to "add the time hook", "make this project time-aware", "install timestamps in this project", "put the timestamp thing in another folder", or when Claude keeps not knowing the date or how much time passed between messages. Creates or merges the settings file, adds gitignore coverage, verifies the command, and never touches user-level settings or memory hooks. Needs the date command (Git Bash on Windows) or Python 3 as a fallback.
 metadata:
   author: pvc
-  version: "1.0.2"
+  version: "1.0.3"
 license: Apache-2.0
 ---
 
